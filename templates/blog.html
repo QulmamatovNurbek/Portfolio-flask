@@ -1,0 +1,42 @@
+{% extends "./base.html" %}
+{% block title %}LOG_READ | Blog{% endblock %}
+{% block body %}
+    <div class="mb-16 flex justify-between items-end">
+        <div>
+            <h1 class="text-5xl font-black mb-4 font-mono">./sys_logs<span class="text-plasma animate-pulse">_</span></h1>
+            <p class="text-slate-400 font-mono text-lg">Texnologiyalar, arxitektura va kodlash falsafasi haqida yozuvlar.</p>
+        </div>
+    </div>
+
+    <div class="space-y-6">
+        <a href="#" class="block bg-[#0d1117] border border-white/10 rounded-3xl p-6 md:p-8 hover:border-plasma transition-colors group flex flex-col md:flex-row gap-8 items-center justify-between">
+            <div class="flex-grow">
+                <div class="flex gap-3 mb-4 font-mono text-xs">
+                    <span class="text-plasma">Mar 02, 2026</span>
+                    <span class="text-slate-600">|</span>
+                    <span class="text-neon">AI & Python</span>
+                </div>
+                <h3 class="text-2xl font-black text-white mb-3 group-hover:text-plasma transition-colors">RAG arxitekturasini noldan qanday qurish mumkin?</h3>
+                <p class="text-slate-400 font-mono text-sm max-w-3xl">LangChain va Pinecone yordamida o'z ma'lumotlaringizni tushunadigan ChatGPT yaratishning to'liq texnik qo'llanmasi.</p>
+            </div>
+            <div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:bg-plasma group-hover:border-plasma transition-all shrink-0">
+                <i data-lucide="arrow-right" class="w-5 h-5 text-white"></i>
+            </div>
+        </a>
+
+        <a href="#" class="block bg-[#0d1117] border border-white/10 rounded-3xl p-6 md:p-8 hover:border-cyber transition-colors group flex flex-col md:flex-row gap-8 items-center justify-between">
+            <div class="flex-grow">
+                <div class="flex gap-3 mb-4 font-mono text-xs">
+                    <span class="text-cyber">Feb 15, 2026</span>
+                    <span class="text-slate-600">|</span>
+                    <span class="text-neon">DevOps</span>
+                </div>
+                <h3 class="text-2xl font-black text-white mb-3 group-hover:text-cyber transition-colors">Docker va GitHub Actions bilan Avtomatik Deploy</h3>
+                <p class="text-slate-400 font-mono text-sm max-w-3xl">Kod push qilingan zahoti serverni yangilash tizimini sozlash sirlari va xavfsizlik qoidalari.</p>
+            </div>
+            <div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:bg-cyber group-hover:text-void transition-all shrink-0">
+                <i data-lucide="arrow-right" class="w-5 h-5 text-white"></i>
+            </div>
+        </a>
+    </div>
+{% endblock %}

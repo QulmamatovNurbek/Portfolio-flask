@@ -1,0 +1,36 @@
+{% extends "./base.html" %}
+{% block title %}SECURE_CONN | Contact{% endblock %}
+{% block body %}
+    <div class="max-w-2xl mx-auto mt-10">
+        <div class="text-center mb-10">
+            <div class="inline-block p-4 rounded-full bg-white/5 border border-white/10 mb-6">
+                <i data-lucide="radio-tower" class="w-8 h-8 text-neon animate-pulse"></i>
+            </div>
+            <h1 class="text-4xl font-black mb-4 font-mono uppercase tracking-widest text-white">Open Secure Channel</h1>
+            <p class="text-slate-400 font-mono text-sm">Ma'lumotlar P2P orqali shifrlanadi (hazil, lekin rost bo'lishi mumkin).</p>
+        </div>
+
+        <form class="bg-[#0d1117] border border-white/10 rounded-[2rem] p-8 shadow-2xl space-y-6 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-neon via-cyber to-plasma"></div>
+            
+            <div class="space-y-2">
+                <label class="font-mono text-xs text-neon uppercase">> Name</label>
+                <input type="text" class="w-full bg-void border border-white/10 rounded-xl px-4 py-3 font-mono text-sm text-white focus:border-neon outline-none" placeholder="Ismingizni kiriting_">
+            </div>
+            
+            <div class="space-y-2">
+                <label class="font-mono text-xs text-cyber uppercase">> Connection_ID (Email/Telegram)</label>
+                <input type="text" class="w-full bg-void border border-white/10 rounded-xl px-4 py-3 font-mono text-sm text-white focus:border-cyber outline-none" placeholder="@username_">
+            </div>
+            
+            <div class="space-y-2">
+                <label class="font-mono text-xs text-plasma uppercase">> Payload (Message)</label>
+                <textarea rows="4" class="w-full bg-void border border-white/10 rounded-xl px-4 py-3 font-mono text-sm text-white focus:border-plasma outline-none resize-none" placeholder="Loyiha haqida yozing..._"></textarea>
+            </div>
+
+            <button type="button" class="w-full bg-white text-void font-bold font-mono py-4 rounded-xl hover:bg-neon hover:shadow-[0_0_20px_rgba(0,255,163,0.4)] transition-all flex justify-center items-center gap-2">
+                Execute Send() <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+        </form>
+    </div>
+{% endblock %}

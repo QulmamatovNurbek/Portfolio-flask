@@ -1,0 +1,38 @@
+{% extends "./base.html" %}
+{% block title %}SYS_MODULES | Services{% endblock %}
+{% block body %}
+    <div class="mb-16 text-center">
+        <h1 class="text-5xl font-black mb-4 font-mono">./capabilities<span class="text-cyber animate-pulse">_</span></h1>
+        <p class="text-slate-400 font-mono text-lg">Mijozlar biznesini avtomatlashtirish uchun taqdim etadigan texnik yechimlarim.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-gradient-to-br from-[#0d1117] to-void border border-white/10 p-10 rounded-[2.5rem] relative group overflow-hidden">
+            <div class="w-16 h-16 bg-neon/10 border border-neon/20 rounded-2xl flex items-center justify-center mb-8">
+                <i data-lucide="bot" class="w-8 h-8 text-neon"></i>
+            </div>
+            <h3 class="text-3xl font-black mb-4">AI Integration & LLMs</h3>
+            <p class="text-slate-400 font-mono text-sm leading-relaxed mb-6">
+                Biznesingizga ChatGPT, Claude yoki Llama kabi modellarni ulash. Ma'lumotlaringiz asosida ishlovchi (RAG) maxsus chatbotlar yaratish va ish jarayonini avtomatlashtirish.
+            </p>
+            <ul class="space-y-2 font-mono text-sm text-slate-300">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-neon"></i> Custom AI Agents</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-neon"></i> Vector Databases</li>
+            </ul>
+        </div>
+
+        <div class="bg-gradient-to-br from-[#0d1117] to-void border border-white/10 p-10 rounded-[2.5rem] relative group overflow-hidden">
+            <div class="w-16 h-16 bg-cyber/10 border border-cyber/20 rounded-2xl flex items-center justify-center mb-8">
+                <i data-lucide="database" class="w-8 h-8 text-cyber"></i>
+            </div>
+            <h3 class="text-3xl font-black mb-4">Backend Architecture</h3>
+            <p class="text-slate-400 font-mono text-sm leading-relaxed mb-6">
+                Minglab foydalanuvchilarni ko'tara oladigan mikroservis arxitekturalari, API va xavfsiz ma'lumotlar bazalarini loyihalash hamda serverga deploy qilish.
+            </p>
+            <ul class="space-y-2 font-mono text-sm text-slate-300">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyber"></i> FastAPI / Django / Node.js</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyber"></i> Docker & CI/CD</li>
+            </ul>
+        </div>
+    </div>
+{% endblock %}
